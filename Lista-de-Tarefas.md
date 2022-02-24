@@ -1,4 +1,4 @@
-> _Criar uma página com 3 currículos dos integrantes (breve apresentação)._
+> _**Criar uma página com 3 currículos dos integrantes (breve apresentação).**_
 
 > Analisar o cenário de negócio a ser modelado
 
