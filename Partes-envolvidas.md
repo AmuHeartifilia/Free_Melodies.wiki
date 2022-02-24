@@ -1,10 +1,10 @@
 
-**Free_Melodies:**
-* Faz conexão entre comprador,metodo de pagamento e músico.
+**Free Melodies:**
+* Faz conexão entre comprador, método de pagamento e músico.
 * Gerencia músicas e licenças de uso de cada comprador.
-* Negocia negócios avulsos
+* Negocia contratos avulsos
 
-**Musicos:**
+**Músicos:**
 * Fornece licença de uso e músicas
 * Negocia contratos avulsos
 
