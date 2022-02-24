@@ -3,9 +3,11 @@
 * Faz conexão entre comprador,metodo de pagamento e músico.
 * Gerencia músicas e licenças de uso de cada comprador.
 * Negocia negócios avulsos
+
 **Musicos:**
 * Fornece licença de uso e músicas
 * Negocia contratos avulsos
+
 **Compradores:**
 * Mensal:
   * Pagamento mensal
