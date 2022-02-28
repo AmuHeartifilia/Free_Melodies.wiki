@@ -13,7 +13,8 @@
   * Pagamento mensal
   * Baixa licenças e músicas
 
-![Assinatura Mensal](https://user-images.githubusercontent.com/91508134/155980805-a1cc6ddd-e0a2-4476-85d0-6084bd36efbf.jpeg)
+
+![Assinatura Mensal](https://user-images.githubusercontent.com/91508134/155981250-8bce9b1a-e215-4cb7-8f7e-8c803728b6d5.jpeg)
 
 
 * Avulso:
@@ -21,6 +22,7 @@
   * Baixa licença de uso
   * Paga porcentagem de lucros
 
-![Assinatura Mensal (1)](https://user-images.githubusercontent.com/91508134/155980935-15d853de-6937-4e1a-85dc-06cd4b0d4115.jpeg)
+
+![Contrato Avulso - Fluxograma](https://user-images.githubusercontent.com/91508134/155981262-bdddd2f8-6689-4fb8-82df-96d2c2d8e9cd.jpeg)
 
 	 
