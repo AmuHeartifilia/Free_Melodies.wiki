@@ -34,7 +34,7 @@ _Processo de Upload de músicas_
 
 
 ![WhatsApp Image 2022-03-09 at 15 58 48](https://user-images.githubusercontent.com/91508134/157550579-5c7b1c48-07d6-4b4a-8037-fcd488d4be82.jpeg)
-/n
+\n
 _Requisição de Contrato_
 
 
