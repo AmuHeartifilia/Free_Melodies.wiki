@@ -1,8 +1,8 @@
-**_# Página Inicial_**
+# _**Página Inicial**_
 
 ![Home3](https://user-images.githubusercontent.com/91508134/158904334-362d7c5d-4c6c-4aca-9a63-18f94d79547c.png)
 
-# **_Opção Login _**
+# _**Opção Login**_
 ![Login](https://user-images.githubusercontent.com/91508134/158904347-1f398fe9-d277-4463-a388-282aae39d8d1.png)
 
 # _**Opção Cadastro Cliente**_
