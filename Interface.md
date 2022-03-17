@@ -20,6 +20,9 @@
 # _**Playlists**_
 ![playlist](https://user-images.githubusercontent.com/91508134/158904954-fd07dc97-7bbc-41b0-b4a2-53568a81a8fd.png)
 
-# _**Lista de Músicas**_
+# _**Fila de Músicas**_
 ![lista](https://user-images.githubusercontent.com/91508134/158904861-86442ae0-7f60-4a1a-9f11-9012c483f7ee.png)
+
+# _**Mais**_
+![mais](https://user-images.githubusercontent.com/91508134/158906658-599cc6e1-b33f-45aa-8e97-0fc34db2ae50.png)
 
