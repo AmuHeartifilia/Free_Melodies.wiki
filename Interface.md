@@ -43,3 +43,8 @@ Amanda de Sousa Martins
 
 ![mais](https://user-images.githubusercontent.com/91508134/158906658-599cc6e1-b33f-45aa-8e97-0fc34db2ae50.png)
 
+# _**Busca**_
+Amanda de Sousa Martins
+
+![busca](https://user-images.githubusercontent.com/91508134/158908563-1d01baa8-b6b0-449b-a60d-da8c78906e93.png)
+
