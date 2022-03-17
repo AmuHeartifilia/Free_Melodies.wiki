@@ -1,0 +1,25 @@
+**_# Página Inicial_**
+
+![Home3](https://user-images.githubusercontent.com/91508134/158904334-362d7c5d-4c6c-4aca-9a63-18f94d79547c.png)
+
+# **_Opção Login _**
+![Login](https://user-images.githubusercontent.com/91508134/158904347-1f398fe9-d277-4463-a388-282aae39d8d1.png)
+
+# _**Opção Cadastro Cliente**_
+![c_c1](https://user-images.githubusercontent.com/91508134/158904409-98ce2588-6fe6-4893-9c23-bb02a78d9782.png)
+
+# _**Continuação Cadastro Cliente**_
+![c_c2](https://user-images.githubusercontent.com/91508134/158904439-6a826762-845a-481b-b973-60f8dbd1b2cd.png)
+
+# _**Biblioteca de Músicas**_
+![home2](https://user-images.githubusercontent.com/91508134/158904447-e4dc3e4a-17f2-4d91-97ac-ce5545d1b0ff.png)
+
+# _**Biblioteca do Usuário**_
+![Biblioteca](https://user-images.githubusercontent.com/91508134/158904501-b5f514d1-122a-44ef-a818-686f469cf625.png)
+
+# _**Playlists**_
+![playlist](https://user-images.githubusercontent.com/91508134/158904954-fd07dc97-7bbc-41b0-b4a2-53568a81a8fd.png)
+
+# _**Lista de Músicas**_
+![lista](https://user-images.githubusercontent.com/91508134/158904861-86442ae0-7f60-4a1a-9f11-9012c483f7ee.png)
+
