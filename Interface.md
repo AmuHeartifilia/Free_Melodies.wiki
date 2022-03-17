@@ -14,7 +14,7 @@
 ### Amanda de Sousa Martins
 ![c_c2](https://user-images.githubusercontent.com/91508134/158904439-6a826762-845a-481b-b973-60f8dbd1b2cd.png)
 
-# _**Biblioteca de Músicas**_
+# _**Biblioteca de Músicas, Configuração do Usuário e Notificações**_
 ### Amanda de Sousa Martins
 ![home2](https://user-images.githubusercontent.com/91508134/158904447-e4dc3e4a-17f2-4d91-97ac-ce5545d1b0ff.png)
 
