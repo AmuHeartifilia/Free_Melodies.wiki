@@ -23,6 +23,11 @@ Amanda de Sousa Martins
 
 ![home2](https://user-images.githubusercontent.com/91508134/158904447-e4dc3e4a-17f2-4d91-97ac-ce5545d1b0ff.png)
 
+# _**Busca**_
+Amanda de Sousa Martins
+
+![busca](https://user-images.githubusercontent.com/91508134/158908563-1d01baa8-b6b0-449b-a60d-da8c78906e93.png)
+
 # _**Biblioteca do Usuário**_
 Amanda de Sousa Martins
 
@@ -43,8 +48,20 @@ Amanda de Sousa Martins
 
 ![mais](https://user-images.githubusercontent.com/91508134/158906658-599cc6e1-b33f-45aa-8e97-0fc34db2ae50.png)
 
-# _**Busca**_
+# _**Comprar Música Avulsa**_
 Amanda de Sousa Martins
+![comprar musica](https://user-images.githubusercontent.com/91508134/158912788-9c88e29b-8aae-4754-ac16-6bf96e3fac01.png)
 
-![busca](https://user-images.githubusercontent.com/91508134/158908563-1d01baa8-b6b0-449b-a60d-da8c78906e93.png)
+# _**Formulário Para Requisição da Música**_
+Amanda de Sousa Martins
+![formulário](https://user-images.githubusercontent.com/91508134/158912841-1a393616-1a3f-4642-ba51-caf0f7aa7e8d.png)
+
+# _**Música Comprada**_
+Amanda de Sousa Martins
+![Música Comprada](https://user-images.githubusercontent.com/91508134/158912885-1a927ca4-7bfa-4eb9-b683-183f2db5be9d.png)
+
+# _**Baixar Direitos**_
+Amanda de Sousa Martins
+![Direitos (1)](https://user-images.githubusercontent.com/91508134/158912922-e9086480-32bb-4a3e-a99d-f68319397803.png)
+
 
