@@ -42,7 +42,10 @@ _Requisição de Contrato_
 
 _Processo de Assinatura de Contrato_
 
+***
 
+![unknown (5)](https://user-images.githubusercontent.com/91508134/159142821-c7297cf3-3832-4f88-8d5d-c627923b4f36.png)
+_Pagamento da Porcentagem do Lucro_
 
 
 
