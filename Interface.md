@@ -76,4 +76,8 @@ Patrícia Helena Soares Medeiros
 Patrícia Helena Soares Medeiros
 ![nova_musica2](https://user-images.githubusercontent.com/99925809/160020429-7ee7a6cc-4b6e-4274-a1cb-94d592106add.png)
 
+### _**Aba Estatísticas**_
+Patrícia Helena Soares Medeiros
+![IMG_20220324_194734](https://user-images.githubusercontent.com/99925809/160022624-cadb8f87-81fa-4aac-99ca-40ed95a09818.jpg)
+
 
