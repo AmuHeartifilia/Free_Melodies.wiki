@@ -64,4 +64,16 @@ Amanda de Sousa Martins
 Amanda de Sousa Martins
 ![Direitos (1)](https://user-images.githubusercontent.com/91508134/158912922-e9086480-32bb-4a3e-a99d-f68319397803.png)
 
+# _**Menu Minha Conta**_
+(Caminho a partir da opção menu)
+Amanda de Sousa Martins
+![menu_int](https://user-images.githubusercontent.com/99925809/160020317-5db46e4c-2a36-4351-9544-8017e8361c0b.png)
+
+Patrícia Helena Soares Medeiros
+![minha_conta](https://user-images.githubusercontent.com/99925809/160019992-6f8489ef-4d2c-4285-b32e-f87fa2fd0390.png)
+
+# _**Nova Música**_
+Patrícia Helena Soares Medeiros
+![nova_musica2](https://user-images.githubusercontent.com/99925809/160020429-7ee7a6cc-4b6e-4274-a1cb-94d592106add.png)
+
 
