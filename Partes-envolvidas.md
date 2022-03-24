@@ -1,4 +1,3 @@
-
 **Free Melodies:**
 * Faz conexão entre comprador, método de pagamento e músico.
 * Gerencia músicas e licenças de uso de cada comprador.
@@ -49,5 +48,6 @@ _Processo de Assinatura de Contrato_
 _Pagamento da Porcentagem do Lucro_
 
 
+![unknown](https://user-images.githubusercontent.com/91508134/160023797-25ec90fc-1753-46fb-b7e2-30014f7b95f5.png)
 
-	 
+_Distribuição de Lucro_
