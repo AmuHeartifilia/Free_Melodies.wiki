@@ -23,6 +23,12 @@ Amanda de Sousa Martins
 
 ![home2](https://user-images.githubusercontent.com/91508134/158904447-e4dc3e4a-17f2-4d91-97ac-ce5545d1b0ff.png)
 
+# _**Contrato Mensal**_
+Gustavo da Silva Versolato
+
+![contratoMensal](https://user-images.githubusercontent.com/71678490/160027493-75170b7a-49cf-4a05-8815-bd1d08ce2df0.png)
+
+
 # _**Busca**_
 Amanda de Sousa Martins
 
