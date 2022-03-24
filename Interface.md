@@ -72,7 +72,7 @@ Amanda de Sousa Martins
 Patrícia Helena Soares Medeiros
 ![minha_conta](https://user-images.githubusercontent.com/99925809/160019992-6f8489ef-4d2c-4285-b32e-f87fa2fd0390.png)
 
-# _*Nova Música*_
+### _**Nova Música**_
 Patrícia Helena Soares Medeiros
 ![nova_musica2](https://user-images.githubusercontent.com/99925809/160020429-7ee7a6cc-4b6e-4274-a1cb-94d592106add.png)
 
