@@ -8,12 +8,12 @@ Amanda de Sousa Martins
 
 ![Login](https://user-images.githubusercontent.com/91508134/158904347-1f398fe9-d277-4463-a388-282aae39d8d1.png)
 
-# _**Opção Cadastro Cliente**_
+# _**Opção Cadastro Cliente/Artista**_
 Amanda de Sousa Martins
 
 ![c_c1](https://user-images.githubusercontent.com/91508134/158904409-98ce2588-6fe6-4893-9c23-bb02a78d9782.png)
 
-# _**Continuação Cadastro Cliente**_
+# _**Continuação Cadastro Cliente/Artista**_
 Amanda de Sousa Martins
 
 ![c_c2](https://user-images.githubusercontent.com/91508134/158904439-6a826762-845a-481b-b973-60f8dbd1b2cd.png)
