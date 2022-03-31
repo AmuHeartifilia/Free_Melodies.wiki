@@ -12,15 +12,14 @@
   * Pagamento mensal
   * Baixa licenças e músicas
 
-
-![Assinatura Mensal](https://user-images.githubusercontent.com/91508134/155981250-8bce9b1a-e215-4cb7-8f7e-8c803728b6d5.jpeg)
-
-
 * Avulso:
   * Negocia uso de música específica (Negócio avulso)
   * Baixa licença de uso
   * Paga porcentagem de lucros
 
+
+***
+## Fluxogramas Sobre o Processo:
 
 ***
 
@@ -47,3 +46,7 @@ _Processo de Assinatura de Contrato_
 
 _Pagamento da Porcentagem do Lucro_
 
+***
+
+![Assinatura Mensal](https://user-images.githubusercontent.com/91508134/155981250-8bce9b1a-e215-4cb7-8f7e-8c803728b6d5.jpeg)
+_Assinatura Mensal_
