@@ -28,6 +28,12 @@ Gustavo da Silva Versolato
 
 ![contratoMensal](https://user-images.githubusercontent.com/71678490/160027493-75170b7a-49cf-4a05-8815-bd1d08ce2df0.png)
 
+# _**Configuração**_
+Gustavo da Silva Versolato
+
+
+![config (1)](https://user-images.githubusercontent.com/71678490/161050789-fddf7ca1-00d5-414d-aa5d-05f614d141bf.png)
+
 
 # _**Busca**_
 Amanda de Sousa Martins
