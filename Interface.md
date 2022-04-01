@@ -53,7 +53,7 @@ Feito por Patrícia Helena Soares
 
 # Assinatura Mensal:
 
-Ao efetuar login ou cadastro, o usuário entrará na tela inicial. Clicando na foto do seu perfil, será exibida 3 opções. Indo em configurações, uma aba menor irá aparecer junto com o botão do "plano vigente". Ao clicar nele, por enfim, ele será informado sobre o plano mensal e terá a possibilidade de assiná-lo.
+Ao efetuar login ou cadastro, o usuário entrará na tela inicial. Clicando na foto do seu perfil, será exibida 3 opções. Indo em configurações, uma aba menor irá aparecer junto com o botão do "plano vigente". Ao clicar nele, por fim, ele será informado sobre o plano mensal e terá a possibilidade de assiná-lo.
 
 Feito por Gustavo Versolato
 
