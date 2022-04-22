@@ -11,7 +11,7 @@
 
 
 
-| ----------- | Processo 1         |
+|  | Processo 1         |
 | ----------- | ------------------ |
 | Ator:       | Artista            |
 | Caso de Uso:| Cadastro de Música | 
@@ -23,19 +23,19 @@
 | Caso de Uso:| Cadastro           | 
 | Descrição:  | O usuário realiza a adesão à plataforma através desse processo, informando dados importantes para o cadastro no sistema, como dados bancários.|
 
-| ----------- | Processo 3         |
+|  | Processo 3         |
 | ----------- | ------------------ |
 | Ator:       | Usuário            |
 | Caso de Uso:| Solicita Música    | 
 | Descrição:  | O usuário escolhe a música desejada e realiza a solicitação para compra dos direitos de uso da mesma pelo artista. |
 
-| ----------- | Processo 4               |
+|  | Processo 4               |
 | ----------- | ------------------------ |
 | Ator:       | Usuário                  |
 | Caso de Uso:| Solicita Plano Mensal    | 
 | Descrição:  | O usuário solicita a cobrança mensal do plano para utilizar de todas as músicas de modo não específica |
 
-| ----------- | Processo 5               |
+|  | Processo 5               |
 | ----------- | ------------------------ |
 | Ator:       | Usuário                  |
 | Caso de Uso:| Baixa Direitos           | 
