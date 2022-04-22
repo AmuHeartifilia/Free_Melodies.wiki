@@ -42,12 +42,12 @@
 | Descrição:  | O usuário, após a aprovação do plano mensal ou da compra avulsa, baixa os direitos de uso diretamente da música em questão. |
 
 
-# UC001 - Cadastro de Música
+### UC001 - Cadastro de Música
 
-# UC002 - Cadastro
+### UC002 - Cadastro
 
-# UC003 - Solicita Música
+### UC003 - Solicita Música
 
-# UC004 - Solicita Plano Mensal
+### UC004 - Solicita Plano Mensal
 
-# UC005 - Baixa Direitos
+### UC005 - Baixa Direitos
