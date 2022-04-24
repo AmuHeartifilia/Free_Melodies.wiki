@@ -19,6 +19,8 @@
 
 > [ • UC001](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC001)
 
+> [ • UC002](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC002)
+
 > [ • UC003](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC003)
 
 > [ • UC004](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC004)
