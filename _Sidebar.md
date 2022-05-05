@@ -25,6 +25,8 @@
 
 > [ • UC003](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC003)
 
+>> [ • Sequência da UC003](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Sequ%C3%AAncia-da-UC003)
+
 > [ • UC004](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC004)
 
 > [ • UC005](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC005)
