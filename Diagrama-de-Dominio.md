@@ -4,6 +4,10 @@ https://app.diagrams.net/
 
 https://www.ateomomento.com.br/uml-diagrama-de-classes/
 
+Alterar:
+
 Quem é dono da música
+
 Quem pode usar a música
+
 + Inverter as setas herança
