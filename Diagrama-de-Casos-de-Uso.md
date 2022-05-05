@@ -4,7 +4,7 @@
 
 | Atores do Sistema                                                                                             |
 | --------------------------------------------------------------------------------------------------------------|
-| 1. Usuário: Usuário que usarão o sistema para comprar o plano mensal ou comprar os diretos avulsos da música. |  
+| 1. Usuário: Usuário que usará o sistema para comprar o plano mensal ou comprar os diretos avulsos da música. |  
 | 2. Artistas: Usuários que cadastram músicas com o objetivo de ganhar alguma renda com suas músicas.           |  
 | 3. Free Melodies: Plataforma que irá proporcionar direitos de uso ao usuário, organizar as músicas cadastradas em sua biblioteca e facilitar a comunicação entre cliente e artista na hora da compra avulsa.|  
 
