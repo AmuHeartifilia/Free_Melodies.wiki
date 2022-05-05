@@ -1,3 +1,3 @@
 
-![NovoSequenciaUC001](https://user-images.githubusercontent.com/91508134/167041273-424cb246-2f58-4bd7-a606-a2332a236465.png)
+![NovoSequenciaUC001](https://user-images.githubusercontent.com/91508134/167041401-e78f900b-95ed-4d3a-9c33-2f54d095164c.png)
 
