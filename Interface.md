@@ -1,7 +1,7 @@
 # Processo de Cadastro:
 O cliente se direciona a página referente ao cadastro, onde estará a opção de ser usuário comum ou um artista (que pode adicionar músicas), após a seleção clicar no botão próximo que, ao ser clicado, abrirá um formulário para preenchimento referente ao tipo de conta.
 Feito por Patrícia Helena Soares
-
+![image](https://user-images.githubusercontent.com/99925809/169623275-0b505566-928b-4d9e-b107-848cfe6fa757.png)
 ![CadastroEscolha](https://user-images.githubusercontent.com/99925809/169623113-e9ea53e7-6335-49b3-a397-91d782f6b440.png)
 Formulário Usuário:
 ![CadastroFormUs](https://user-images.githubusercontent.com/99925809/169623159-13371fac-1ad6-483c-ae76-af77707efb49.png)
