@@ -17,6 +17,8 @@
 
 [ • Diagrama de Casos de Uso](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Diagrama-de-Casos-de-Uso)
 
+[ • Diagrama de Domínio](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Diagrama-de-Dominio)
+
 > [ • UC001](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC001)
 
 >> [ • Sequência da UC001](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Sequ%C3%AAncia-da-UC001)
