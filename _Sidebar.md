@@ -33,4 +33,8 @@
 
 > [ • UC004](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC004)
 
+>> [ • Sequência da UC004](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Sequência-da-UC004)
+
 > [ • UC005](https://github.com/AmuHeartifilia/Free_Melodies/wiki/UC005)
+
+>> [ • Sequência da UC005](https://github.com/AmuHeartifilia/Free_Melodies/wiki/Sequência-da-UC005)
